@@ -1,0 +1,4 @@
+Cython==0.29.32
+pyobjc-core==8.5
+pyobjc-framework-Cocoa==8.5
+pyperclip==1.8.2
